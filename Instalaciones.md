@@ -3,7 +3,7 @@
 1. Clonar proyecto
 2. Instalar las dependencias
 ```
-npm intall
+npm install
 o
 yarn install
 ```
